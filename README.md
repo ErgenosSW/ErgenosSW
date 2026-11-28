@@ -58,11 +58,11 @@ Being both a gamer and a playtester shapes the way I build software. I notice ro
 | Project | What it does |
 |---|---|
 | **[ErgenProton-WoW](https://github.com/ErgenosSW/ErgenProton-WoW)** | A focused GE-Proton derivative for Battle.net and World of Warcraft, developed around controlled benchmarks, compatibility testing and a dedicated `umu-wow` profile. |
-| **[ManyTongues](https://github.com/ErgenosSW/ManyTongues)** | My continuation of the classic Tongues roleplay addon, bringing languages, gradual fluency, dialects and speech effects to modern World of Warcraft. |
+| **[ManyTongues](https://github.com/ErgenosSW/ManyTongues)** | My continuation of the classic Tongues roleplay addon for WoW Retail and WoW Forever, with languages, gradual fluency, dialects, speech effects and translation queues. |
 
 ErgenProton-WoW grew out of practical testing on ErgenOS. Its first optimization produced a measurable improvement in WoW Retail on the tested system, while Retail and Classic Era both completed real gameplay testing successfully. The project stays deliberately conservative: changes should solve a real problem or demonstrate a repeatable benefit.
 
-ManyTongues is a different kind of systems work - built in Lua around chat APIs, compatibility constraints and the wonderfully messy challenge of making roleplay feel more alive. It includes a rebuilt settings window, channel controls and per-player translators while preserving the spirit of the original addon.
+ManyTongues is a different kind of systems work - built in Lua around chat APIs, compatibility constraints and the wonderfully messy challenge of making roleplay feel more alive. It includes a rebuilt settings window, IC/OOC controls, favorite languages, animal speech and per-player translators while preserving the spirit of the original addon.
 
 *When I'm not rebuilding an Arch-based system or chasing a broken bootloader, you can probably find me somewhere in Azeroth.*
 
@@ -83,12 +83,13 @@ Lurra is the other side of how I create. ErgenOS is about understanding systems 
 | Project | What it does |
 |---|---|
 | **[ErgenOS Linux](https://github.com/ErgenosSW/ErgenOS-Linux)** | The distribution, Archiso profile, Calamares installer and system defaults. |
-| **[ErgenPac](https://github.com/ErgenosSW/ErgenPac)** | Graphical package manager, system updater and hardware-aware Driver Manager for ErgenOS. |
-| **[ErgenCTL](https://github.com/ErgenosSW/ErgenCTL)** | Diagnostics, boot-log inspection, snapshot checks and guided system recovery. |
+| **[ErgenPac](https://github.com/ErgenosSW/ErgenPac)** | Graphical package manager, system updater, Driver Manager and optional Gaming catalog for ErgenOS. |
+| **[ErgenCTL](https://github.com/ErgenosSW/ErgenCTL)** | Diagnostics, Gaming Check, boot-log inspection and guided bootloader and snapshot recovery. |
 | **[ErgenOS Welcome](https://github.com/ErgenosSW/ErgenOS-Welcome)** | The first-login starting point with system information and shortcuts to ErgenOS tools. |
 | **[ErgenOS Repo](https://github.com/ErgenosSW/ErgenOS-Repo)** | Signed Pacman repository and package-signing keyring for ErgenOS software. |
-| **[ErgenOS Secure Boot](https://github.com/ErgenosSW/ErgenOS-SecureBoot)** | Experimental post-install Secure Boot setup using signed shim and a locally enrolled Machine Owner Key. |
+| **[ErgenOS Secure Boot](https://github.com/ErgenosSW/ErgenOS-SecureBoot)** | Optional post-install Secure Boot setup using signed shim and a locally enrolled Machine Owner Key. |
 | **[ErgenOS Website](https://github.com/ErgenosSW/ErgenOS-Website)** | Official project website, release information and installation documentation. |
+| **[ErgenOS Wiki](https://ergenossw.github.io/ErgenOS-Wiki/)** | Installation, recovery and troubleshooting guides in English and Polish. |
 
 ## What I work with
 
@@ -160,7 +161,7 @@ ErgenOS is open source and still young. Bug reports, hardware-test results, tran
 
 <div align="center">
 
-**[Explore ErgenOS](https://ergenossw.github.io/ErgenOS-Website/)** · **[Report an issue](https://github.com/ErgenosSW/ErgenOS-Linux/issues)** · **[Download 1.2](https://ergenossw.github.io/ErgenOS-Website/#download)**
+**[Explore ErgenOS](https://ergenossw.github.io/ErgenOS-Website/)** · **[Report an issue](https://github.com/ErgenosSW/ErgenOS-Linux/issues)** · **[Download 1.3](https://ergenossw.github.io/ErgenOS-Website/#download)**
 
 `Your system. Under control.`
 
