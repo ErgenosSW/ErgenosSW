@@ -4,7 +4,7 @@
 
 <div align="center">
 
-[![ErgenOS](https://img.shields.io/badge/ErgenOS-1.3-0aa7ff?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/ErgenosSW/ErgenOS-Linux)
+[![ErgenOS](https://img.shields.io/badge/ErgenOS-1.3.1-0aa7ff?style=for-the-badge&logo=linux&logoColor=white)](https://github.com/ErgenosSW/ErgenOS-Linux)
 [![Personal Website](https://img.shields.io/badge/Personal_Website-ergenos.dev-0aa7ff?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://ergenos.dev/)
 [![Website](https://img.shields.io/badge/Official_Website-Visit-0068ff?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://ergenossw.github.io/ErgenOS-Website/)
 [![Download](https://img.shields.io/badge/Download-ISO-0758da?style=for-the-badge&logo=files&logoColor=white)](https://ergenossw.github.io/ErgenOS-Website/#download)
@@ -20,7 +20,7 @@ The name **Ergenos** comes from my wonderfully imperfect attempt at Sindarin: **
 
 My main project is **[ErgenOS](https://github.com/ErgenosSW/ErgenOS-Linux)** - an independent Arch Linux based desktop distribution built around GNOME, approachable system management and practical Btrfs recovery.
 
-ErgenOS started as an experiment. It now has a complete graphical installer, its own signed package repository, dedicated desktop applications and a stable **1.3 release**.
+ErgenOS started as an experiment. It now has a complete graphical installer, its own signed package repository, dedicated desktop applications and a stable **1.3.1 release**.
 
 > Build it. Break it. Recover it. Improve it.
 
@@ -161,7 +161,7 @@ ErgenOS is open source and still young. Bug reports, hardware-test results, tran
 
 <div align="center">
 
-**[Explore ErgenOS](https://ergenossw.github.io/ErgenOS-Website/)** · **[Report an issue](https://github.com/ErgenosSW/ErgenOS-Linux/issues)** · **[Download 1.3](https://ergenossw.github.io/ErgenOS-Website/#download)**
+**[Explore ErgenOS](https://ergenossw.github.io/ErgenOS-Website/)** · **[Report an issue](https://github.com/ErgenosSW/ErgenOS-Linux/issues)** · **[Download 1.3.1](https://ergenossw.github.io/ErgenOS-Website/#download)**
 
 `Your system. Under control.`
 
